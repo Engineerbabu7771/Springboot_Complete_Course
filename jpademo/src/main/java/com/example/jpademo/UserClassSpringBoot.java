@@ -7,8 +7,6 @@ import jakarta.persistence.Id;
 
 @Entity
 public class UserClassSpringBoot {
-    public UserClassSpringBoot() {
-    }
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -16,8 +14,7 @@ public class UserClassSpringBoot {
 
     private String name;
 
-    public UserClassSpringBoot(String name) {
-        this.name = name;
+    public UserClassSpringBoot() {
     }
 
     public UserClassSpringBoot(Long id, String name) {
@@ -32,4 +29,9 @@ public class UserClassSpringBoot {
     public String getName() {
         return name;
     }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
 }
